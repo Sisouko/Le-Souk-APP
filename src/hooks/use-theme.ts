@@ -1,14 +1,23 @@
-/**
- * Learn more about light and dark modes:
- * https://docs.expo.dev/guides/color-schemes/
- */
 
-import { Colors } from '@/constants/theme';
-import { useColorScheme } from '@/hooks/use-color-scheme';
+
+import { useColorScheme } from "./use-color-scheme";
+
+
+const Colors: { [key: string]: any } = (() => {
+  try {
+    
+    const mod = require("../constants/theme");
+    return mod && mod.Colors
+      ? mod.Colors
+      : { light: {}, dark: {}, unspecified: {} };
+  } catch (e) {
+    return { light: {}, dark: {}, unspecified: {} };
+  }
+})();
 
 export function useTheme() {
   const scheme = useColorScheme();
-  const theme = scheme === 'unspecified' ? 'light' : scheme;
+  const theme = scheme === "unspecified" ? "light" : scheme;
 
   return Colors[theme];
 }
