@@ -29,23 +29,24 @@ export default function HomeScreen() {
       <Text style={styles.title}>Le Petit Souk</Text>
 
       
-      <Text style={styles.subtitle}>Restaurant Traditionnel Marocain</Text>
+      <Text style={styles.subtitle}>Traditional Moroccan Restaurant</Text>
 
       
       <Text style={styles.welcome}>
-        Bienvenue ! Découvrez nos plats traditionnels préparés avec amour au cœur de Beni Mellal.
+        Your taste,OUR TABLE.
       </Text>
+    
 
      
       {visitCount > 0 && (
         <Text style={styles.counter}>
-          Vous avez consulté le menu {visitCount} fois
+          You have viewed the menu {visitCount} times.
         </Text>
       )}
 
      
       <TouchableOpacity style={styles.button} onPress={handleViewMenu}>
-        <Text style={styles.buttonText}>Voir le Menu</Text>
+        <Text style={styles.buttonText}>View the Menu</Text>
       </TouchableOpacity>
 
     </View>
@@ -75,7 +76,8 @@ const styles = StyleSheet.create({
     letterSpacing: 1,
   },
   welcome: {
-    fontSize: 15,
+    fontSize: 30,
+    fontFamily: 'Roboto',
     color: '#2C1A0E',
     textAlign: 'center',
     lineHeight: 24,

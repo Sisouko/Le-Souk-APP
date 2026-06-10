@@ -36,7 +36,7 @@ export default function MenuItem({ item, onPress, isSelected }) {
 
 const styles = StyleSheet.create({
   card: {
-    backgroundColor: '#000000',
+    backgroundColor: '#FDF6EC',
     borderRadius: 12,
     padding: 16,
     marginBottom: 10,
@@ -47,7 +47,7 @@ const styles = StyleSheet.create({
     borderColor: '#E8D5B7',
   },
   cardSelected: {
-    borderColor: '#F5CBA0',
+    borderColor: '#884d11',
     borderWidth: 2,
   },
   image: {
@@ -77,26 +77,26 @@ const styles = StyleSheet.create({
   name: {
     fontSize: 15,
     fontWeight: '500',
-    color: '#e6e6e6',
+    color: '#000000',
     marginBottom: 6,
   },
   badge: {
     alignSelf: 'flex-start',
-    backgroundColor: '#1a1a1a',
+    backgroundColor: '#C1440E',
     borderRadius: 6,
     paddingHorizontal: 8,
     paddingVertical: 3,
     borderWidth: 1,
-    borderColor: '#333',
-  },
+    borderColor: '#FDF6EC',
+    },
   badgeText: {
     fontSize: 11,
-    color: '#A0A5BA',
+    color: '#FDF6EC',
     fontWeight: '500',
   },
   price: {
     fontSize: 16,
     fontWeight: '500',
-    color: '#F09A6C',
+    color: '#C1440E',
   },
 });

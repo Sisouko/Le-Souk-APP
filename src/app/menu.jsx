@@ -48,7 +48,7 @@ export default function Menu() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#000000',
+    backgroundColor: '#FDF6EC',
   },
   content: {
     padding: 20,
@@ -69,7 +69,7 @@ const styles = StyleSheet.create({
   },
   selection: {
     marginTop: 16,
-    backgroundColor: '#C76B54',
+    backgroundColor: '#C1440E',
     borderRadius: 10,
     padding: 14,
     alignItems: 'center',
